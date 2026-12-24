@@ -1,0 +1,22 @@
+name: gloom
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: finance
+  tags:
+    - finance
+    - market-data
+    - sec-filings
+    - remote
+about:
+  title: Gloom
+  description: Market data and company research for AI assistants, with stock quotes, price history, financials, SEC filings and news. A free account covers delayed data, and paid plans add live data, options and earnings call transcripts.
+  icon: https://www.google.com/s2/favicons?domain=gloom.sh&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://api.gloom.sh/mcp
+oauth:
+  - provider: gloom
+    secret: gloom.personal_access_token
+    env: GLOOM_PERSONAL_ACCESS_TOKEN
